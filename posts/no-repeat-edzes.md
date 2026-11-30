@@ -51,7 +51,7 @@ A változatosság is segíthet. Egy 2016-os kísérletben korábban inaktív egy
 
 ## Az én tapasztalatom
 
-> **Saját tapasztalat:** Én akkor csinálok no repeat edzést, amikor nincs energiám, vagy fejben nincs kapacitásom egy edzéstervre, a sorozatok és az ismétlések számolására. Ilyenkor csak elindítok egy videót, és követem. Azt vettem észre, hogy ez segít abban, hogy ne essek ki teljesen a rutinból. Nem ettől fejlődöm a legtöbbet, de a mozgás megmarad a hetemben, és utána a „rendes” edzéshez is könnyebb visszatérni.
+> **Saját tapasztalat:** Én akkor csinálok no repeat edzést, amikor nincs energiám, vagy mentálisan nem vagyok kész egy komolyabb edzésre, a sorozatokra való odafigyelésre. Ilyenkor csak elindítok egy no-repeat videót, és követem. Azt vettem észre, hogy ez segít abban, hogy ne essek ki teljesen a rutinból. Nem ettől fejlődöm a legtöbbet, de a mozgás megmarad a hetemben, és utána a „rendes” edzéshez is könnyebb visszatérni. Nemrégiben pont egy betegeskedős, nagyon stresszes időszakon mentem keresztül, amikor se erőm, se kedvem nem volt odafigyelni. Ekkor találtam 1-2 20 perces videót, amit egy nehezebb nap vagy hét után is van kedvem megcsinálni, mert ugyan rövid, de felpörget, súlyzózom is, ugrálok is. Lemozgat és stresszt old egyben, és sokáig ez volt az egyetlen célom, meg hogy ne teljesen fejlődjek vissza.
 
 Szerintem ez a no repeat edzés igazi értéke: **nem a fő edzésed, hanem a biztonsági háló**. Azokra a napokra, amikor a másik lehetőség nem a tökéletes edzés lenne, hanem a semmi.
 
@@ -59,7 +59,7 @@ Szerintem ez a no repeat edzés igazi értéke: **nem a fő edzésed, hanem a bi
 
 Az őszinteséghez hozzátartozik, hogy vannak korlátai:
 
-- **Nehéz a fokozatos nehezítés.** Mivel minden gyakorlat csak egyszer, rövid ideig szerepel, és a videók általában változnak, nehéz követni, hogy ugyanabban a gyakorlatban fejlődsz-e. Az izom- és erőfejlődéshez pedig az kell, hogy idővel nehezebb legyen a terhelés.
+- **Nehéz a fokozatos nehezítés.** Mivel minden gyakorlat csak egyszer, rövid ideig szerepel, és a videók általában változnak, nehéz követni, hogy ugyanabban a gyakorlatban fejlődsz-e. Az izom- és erőfejlődéshez pedig az kell, hogy idővel nehezebb legyen a terhelés. Egyébként nem lehetetlen, én is növeltem a súlyokat fél-egy kg-mal bizonyos edzések alatt. Persze a legtöbb gyakorlatban nem fejlődtem, inkább stagnáltam.
 - **Kevés a terhelés egy-egy izomra.** 30–45 másodperc egy gyakorlatból, egyszer: ez a nagyobb izmoknak, főleg a lábnak, edzett embernél nem elég ahhoz, hogy a maximumot hozza ki belőlük.
 - **Sok az ugrás.** Sok videó ugrásokra épül, ami nem mindenkinek való (például ízületi panaszok, túlsúly, gátizom-problémák esetén). Keress „low impact”, azaz ugrásmentes változatot.
 - **A technika háttérbe szorulhat.** A gyors váltások miatt könnyű kapkodni. Inkább csinálj kevesebb ismétlést jó formában.
