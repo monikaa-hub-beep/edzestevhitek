@@ -144,7 +144,7 @@ A kenderfehérjét a kendermag sajtolása után visszamaradó pogácsából őrl
 - **Kevés leucin és lizin:** egy 2018-as vizsgálatban a vizsgált növényi fehérjék közül a **kenderben volt a legkevesebb leucin** (kb. 5%, szemben a tejsavó 10% fölötti értékével).
 - **Íz és állag:** földes, „füves” íze és szemcsés állaga van, nem mindenkinek ízlik.
 - **A sok rost** érzékeny gyomrúaknál, nagy adagban puffadást okozhat.
-- **THC:** a kenderből készült élelmiszerekben nyomokban lehet THC (a kender bódító hatóanyaga). Az EU 2023 óta szigorú felső határt szab: a kendermagból készült száraz termékekben, így a kenderfehérjében is legfeljebb **3 mg/kg** lehet. Ez a mennyiség nem okoz bódulatot, de doppingellenőrzésnek kitett versenyzőknek érdemes óvatosnak lenniük, és csak bevizsgált terméket választaniuk.
+- **THC:** a kenderfehérje az élelmiszer-célra engedélyezett **ipari kender** magjából készül, nem a bódító fajtákból: ezeknek a fajtáknak a THC-tartalma 0,3% alatti. Maga a mag nem tartalmaz THC-t, de betakarításkor és feldolgozáskor a virágokkal, levelekkel érintkezve nyomokban rákerülhet. Ezért az EU 2023 óta felső határt szab: a kendermagból készült száraz termékekben, így a kenderfehérjében is legfeljebb **3 mg/kg** THC lehet. Ez a mennyiség nem okoz bódulatot. Ha doppingellenőrzésnek kitett versenyző vagy, a biztonság kedvéért válassz bevizsgált terméket.
 
 **Mikor jó választás?** Ha a fő célod nem a maximális izomépítés, hanem egy **tápláló, rostban gazdag kiegészítő** a turmixba vagy a zabkásába. Izomépítéshez inkább **keverékben** érdemes használni (például borsóval vagy szójával), vagy a szója- és borsóport választani.
 
@@ -199,5 +199,6 @@ Egy 2021-es meta-analízis szerint ugyanakkor az állati fehérje az **50 év al
 
 - House JD, Neufeld J, Leson G (2010): Evaluating the quality of protein from hemp seed (Cannabis sativa L.) products through the use of the protein digestibility-corrected amino acid score method. *Journal of Agricultural and Food Chemistry* 58(22):11801–11807. [PubMed](https://pubmed.ncbi.nlm.nih.gov/20977230/)
 - Az Európai Bizottság (EU) 2022/1393 rendelete a kendermagban és a belőle készült termékekben megengedett THC-szintről. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2022/1393/oj/hun)
+- Német Szövetségi Kockázatértékelési Intézet (BfR): Questions and answers on the health risks of food and feed containing hemp. [BfR](https://www.bfr.bund.de/en/frequently_asked_questions_about_the_health_risks_of_foods_containing_hemp-279961.html)
 
 </div>
