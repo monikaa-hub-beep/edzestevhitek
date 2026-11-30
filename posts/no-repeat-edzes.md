@@ -33,7 +33,7 @@ Hogy mennyire hatékony, az a **céltól** függ. Az általános egészséghez, 
 
 ## 2. tévhit: egy kihagyott „rendes” edzés helyett jobb a semmi
 
-Sokan úgy gondolkodnak: ha nem tudom végigcsinálni a tervezett edzést, akkor inkább ki se hagyom, hanem egyáltalán nem edzek. Ez a „mindent vagy semmit” gondolkodás az egyik legnagyobb ellensége a hosszú távú fejlődésnek.
+Sokan úgy gondolkodnak: ha nem tudom végigcsinálni a tervezett edzést, akkor inkább egyáltalán nem edzek. Ez a „mindent vagy semmit” gondolkodás az egyik legnagyobb ellensége a hosszú távú fejlődésnek.
 
 A kutatások szerint a **fenntartáshoz meglepően kevés is elég**. Egy 2021-es áttekintés azt vizsgálta, mennyi edzés kell ahhoz, hogy megmaradjon az, amit már elértél. Az általános népességben az állóképesség akár 15 hétig megtartható, ha az edzések száma heti kettőre csökken, vagy az edzésmennyiség 33–66%-kal (alkalmanként akár 13–26 percre) csökken, amíg az intenzitás (a pulzus) megmarad. Az erőnél hasonló a kép: gyakorlatonként heti egy sorozat (idősebbeknél talán kicsit több) valószínűleg elég ahhoz, hogy egy ideig szinten tartsd magad, ha nem csökkented, mennyire nehéz a terhelés.
 
