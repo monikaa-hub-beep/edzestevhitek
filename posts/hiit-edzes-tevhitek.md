@@ -65,7 +65,7 @@ Tehát a **HIIT edzés 50 felett** is lehet hasznos és biztonságos, de néhán
 - Válassz **ízületkímélő** formát: kerékpár, szobabicikli, emelkedőn gyaloglás, evezőgép, úszás. Ugrálni nem kötelező.
 - Kezdd **rövidebb** terhelési szakaszokkal és hosszabb pihenővel.
 
-## 5. tévhit: a HIIT-et úgysem lehet kitartani, mert mindenki utálja
+## 5. tévhit: a HIIT mellett úgysem lehet kitartani, mert mindenki utálja
 
 Sokáig az volt a szakmai vita tárgya, hogy a HIIT túl kellemetlen ahhoz, hogy az emberek hosszú távon csinálják. Egy 2024-es összefoglaló szerint a vizsgálatokban a HIIT **ugyanolyan élvezetes** volt, mint a folyamatos kardió, és a kitartás is hasonló volt: felügyelt programokban mindkettőnél 89% fölötti, otthon, egyedül mindkettőnél 69% alatti.
 
