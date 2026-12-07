@@ -1,5 +1,5 @@
 ---
-title: "A nők a súlyzózástól túl izmosak lesznek? Miért nem kell félned a „bedagadástól”"
+title: "A nők a súlyzózástól túl izmosak lesznek? Miért nem kell félned a „bedurranástól”"
 date: 2026-12-04
 summary: "Sok nő azért kerüli a súlyzót, mert fél, hogy túl izmos lesz. Megnéztük, miért nem így működik a női test, mennyi idő és mi kell valójában a nagy izomtömeghez, és mit ad helyette a súlyzós edzés."
 cover: images/noi-izom-borito.png
@@ -12,7 +12,7 @@ category: "Nők és edzés, Edzéstípusok"
 
 Ez a félelem érthető, de a kutatások és az élettan alapján **alaptalan**. Nézzük meg, miért.
 
-> **Tévhit:** Ha egy nő nehéz súlyokkal edz, gyorsan „bedagad”, és túl izmos lesz.
+> **Tévhit:** Ha egy nő nehéz súlyokkal edz, gyorsan „bedurran”, és túl izmos lesz.
 
 ## A hormonok: a legfontosabb különbség
 
@@ -42,6 +42,7 @@ Egy átlagos nő, aki heti 2–3 alkalommal nehéz súlyokkal edz, ehhez képest
 Ez valós tapasztalat, csak más az oka:
 
 - **Közvetlenül edzés után** a megdolgoztatott izmokba több vér és folyadék áramlik (pumpa). Ez órákon belül elmúlik.
+- Az edzés közben és után felléphet egy átmeneti, vizesedés okozta duzzanat (úgynevezett "bedurranás" vagy gyulladásos vízvisszatartás), amely viszonylag hamar elmúlik.
 - **Az első hetekben** az izmok több glikogént és vizet raktároznak, ami pár száz grammot, esetleg egy kilót jelenthet a mérlegen. Ez nem zsír és nem izom.
 - Ha az edzés mellett **többet eszel**, mert éhesebb vagy, az a zsírszövetben is megjelenhet. Ilyenkor nem az izom „dagaszt”, hanem az étkezés változott.
 
