@@ -61,7 +61,7 @@ Egy kiegyensúlyozott, heti 4–5 alkalmas **zsírégető kardió edzésterv** e
 - **Válassz olyan kardiót, amit szeretsz.** A legjobb zsírégető mozgás az, amit tartósan csinálsz.
 - **Ha túlsúlyos vagy ízületi panaszod van**, kezdj ízületkímélő formával: séta, kerékpár, úszás, vízi torna.
 - **Fokozatosan növeld** az időt és az intenzitást, ne az első héten akarj mindent.
-- **A hétköznapi mozgás is számít:** a lépcső, a gyaloglás, a kertészkedés mind ég el energiát.
+- **A hétköznapi mozgás is számít:** a lépcső, a gyaloglás, a kertészkedés mind éget energiát.
 - **Egyél elég fehérjét**, hogy a fogyás közben megmaradjon az izom.
 
 ## Röviden
