@@ -273,7 +273,8 @@ def build_post(p, posts):
     others = (same + rest)[:3]
     cover = (f'<figure class="cover"><img src="{esc(local(p["cover"]))}" alt="{esc(p["cover_alt"])}" fetchpriority="high"></figure>'
              if p["cover"] else "")
-    upd = f' · frissítve: <time datetime="{p["updated"]}">{hu_date(p["updated"])}</time>' if p["updated"] else ""
+    upd = f' · Frissítve: <time datetime="{p["updated"]}">{hu_date(p["updated"])}</time>' if p["updated"] else ""
+    pub = "Megjelent: " if p["updated"] else ""
     tags = ("".join(f'<a class="cat" href="{cat_url(c)}">{esc(c)}</a>' for c in p["cats"]) +
             "".join(f'<span class="tag">{esc(t)}</span>' for t in p["tags"]))
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"],
@@ -290,7 +291,7 @@ def build_post(p, posts):
 <div class="meta">{tags}</div>
 <h1>{esc(p["title"])}</h1>
 <p class="lede">{esc(p["summary"])}</p>
-<p class="byline"><time datetime="{p["date"]}">{hu_date(p["date"])}</time>{upd} · {p["minutes"]} perc olvasás</p>
+<p class="byline">{pub}<time datetime="{p["date"]}">{hu_date(p["date"])}</time>{upd} · {p["minutes"]} perc olvasás</p>
 </header>
 <div class="w">{cover}</div>
 <div class="w prose">

@@ -46,7 +46,7 @@ Text with **bold**, *italic* and [a link](https://pubmed.ncbi.nlm.nih.gov/...).
 - **Newest first:** the home page and the article list are sorted by `date`.
 - **Scheduling:** a post with a future `date` stays hidden. The site rebuilds every morning, so it appears automatically on that day.
 - **Draft:** add `draft: true` to the header, or start the file name with `_`.
-- **Updated article:** add `updated: 2027-01-10`.
+- **Updated article:** keep the original `date`, and add `updated: 2027-01-10` (the day you added new content). The article then shows "Megjelent: … · Frissítve: …", and Google gets the new date too.
 
 ### Images
 Put the file into `images/`, then on its own line:

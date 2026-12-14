@@ -39,6 +39,11 @@
       "description": "Női edzés, súlyzózás, menopauza: tévhitek, amelyek a nőket tartják vissza."
     },
     {
+      "slug": "edzes-50-felett",
+      "name": "Edzés 50 felett",
+      "description": "Tévhitek az edzésről 50 felett: súlyzózás, ízületek, egyensúly, fehérje és regeneráció, a kutatások tükrében."
+    },
+    {
       "slug": "gyujtemenyek",
       "name": "Gyűjtemények",
       "description": "Több tévhit egy helyen: toplisták és összefoglalók egy-egy témáról."
