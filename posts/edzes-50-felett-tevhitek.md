@@ -80,7 +80,7 @@ Ha videóval kezdenél bele, ezeket a csatornákat ajánlom:
 
 - **Leslie Sansone (Walk at Home)**: beltéri sétaedzések, például a nagyon népszerű „1 Mile Happy Walk”, kb. 15 perc. [Csatorna](https://www.youtube.com/@WalkAtHomebyLeslieSansone)
 - **SeniorShape**: idősebbeknek szóló edzések: erősítés, egyensúly, nyújtás, akár székkel. [Keresés a YouTube-on](https://www.youtube.com/results?search_query=SeniorShape+workout)
-- **Michelle Briehler**: menopauza alatti és utáni edzések. [Keresés a YouTube-on](https://www.youtube.com/results?search_query=Michelle+Briehler+menopause+workout)
+- **Michelle Briehler**: menopauza alatti és utáni edzések. Megerőltetőbb, mint a fentebbi két edzés, de kis súlyokkal is el lehet kezdeni. [Keresés a YouTube-on](https://www.youtube.com/results?search_query=Michelle+Briehler+menopause+workout)
 
 > **Megjegyzés:** A videók nem a mi tartalmaink. Válassz a szintednek megfelelő változatot, és ha ízületi panaszod van, keress ugrásmentes („low impact”) edzést.
 
