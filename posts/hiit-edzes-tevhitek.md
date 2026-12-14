@@ -1,11 +1,12 @@
 ---
 title: "HIIT edzés tévhitek: tényleg ez a legjobb zsírégető, és 50 felett veszélyes?"
 date: 2026-11-30
+updated: 2026-12-14
 summary: "Mi az a HIIT edzés vagy intervall edzés, mennyire égeti a zsírt, mik a hátrányai, és jó-e kezdőknek vagy 50 felett? Megnéztük, mit mondanak a kutatások, és adunk egy otthoni HIIT edzést kezdőknek."
 cover: images/hiit-borito.png
 cover_alt: "Pulzusgörbe váltakozó magas és alacsony szakaszokkal, stopperóra és ugrókötél, felirat: Rövid, de kemény"
 tags: "HIIT edzés, Kardió"
-category: "Edzéstípusok, Gyűjtemények"
+category: "Edzéstípusok, Gyűjtemények, Edzés 50 felett"
 ---
 
 A **HIIT edzés** az elmúlt évek egyik legnagyobb fitneszslágere: rövid, kemény szakaszok, közöttük pihenő, és húsz perc alatt kész vagy. Sok helyen úgy hirdetik, mint a leggyorsabb zsírégetőt, ami „órákig égeti utána is a kalóriát”. Mások szerint viszont kezdőknek és idősebbeknek kifejezetten veszélyes.
@@ -103,6 +104,16 @@ Egy egyszerű, ugrálás nélküli **otthoni HIIT edzés kezdőknek**, eszköz n
 A HIIT-ből a legtöbbet akkor hozod ki, ha **erősítéssel** és rendszeres, könnyebb mozgással (például sétával) együtt csinálod.
 
 > **Megjegyzés:** Ha mellkasi fájdalmat, szokatlan légszomjat, szédülést vagy szívdobogást érzel edzés közben, azonnal hagyd abba, és fordulj orvoshoz.
+
+## Videók kipróbálásra
+
+Ha videóval csinálnád a HIIT-et, ezeket ajánlom:
+
+- **Heather Robertson**: HIIT edzések, köztük ugrásmentes („low impact”) változatok. [Keresés a YouTube-on](https://www.youtube.com/results?search_query=Heather+Robertson+low+impact+HIIT)
+- **Sport Commando**: otthoni edzésvideók. [Csatorna](https://www.youtube.com/@sportcommando)
+- **FITatHome Fitness**: otthoni edzésvideók. [Csatorna](https://www.youtube.com/c/FITatHomeFitness)
+
+> **Megjegyzés:** A videók nem a mi tartalmaink. Válassz a szintednek megfelelő változatot, és ha ízületi panaszod van, keress ugrásmentes („low impact”) edzést.
 
 ## Röviden
 

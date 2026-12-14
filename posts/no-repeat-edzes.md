@@ -76,6 +76,16 @@ Ha a célod az **izomépítés vagy az erő**, a no repeat edzés mellé (vagy a
 - **Kombináld:** például heti 2 tervezett erősítő edzés, és a többi napon, ha nincs energiád egy teljes edzésre, egy no repeat videó.
 - **Ne ítéld meg magad:** egy 15 perces edzés egy fáradt napon nem kudarc, hanem pont az, ami a hosszú távú rutint megtartja.
 
+## Videók kipróbálásra
+
+Ha kipróbálnád a no repeat edzést, ezeket a csatornákat ajánlom:
+
+- **Heather Robertson**: rengeteg no repeat edzés, 10 perctől egy óráig, súlyzóval és anélkül. [Keresés a YouTube-on](https://www.youtube.com/results?search_query=Heather+Robertson+no+repeat+workout)
+- **FITatHome Fitness**: otthoni edzésvideók. [Csatorna](https://www.youtube.com/c/FITatHomeFitness)
+- **Sport Commando**: otthoni edzésvideók. [Csatorna](https://www.youtube.com/@sportcommando)
+
+> **Megjegyzés:** A videók nem a mi tartalmaink. Válassz a szintednek megfelelő változatot, és ha ízületi panaszod van, keress ugrásmentes („low impact”) edzést.
+
 ## Röviden
 
 - A **no repeat edzés** valódi edzés: a WHO szerint minden mozgás számít.

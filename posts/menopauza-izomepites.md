@@ -5,7 +5,7 @@ summary: "Sok nő úgy érzi, a menopauza után már késő izmot építeni, és
 cover: images/menopauza-borito.png
 cover_alt: "Kézisúlyzó, egy csont stilizált rajza és egy felfelé mutató nyíl, felirat: Soha nem késő"
 tags: "Menopauza, Súlyzós edzés, Női edzés"
-category: "Nők és edzés, Edzéstípusok"
+category: "Nők és edzés, Edzéstípusok, Edzés 50 felett"
 ---
 
 „Ötven fölött már úgysem lehet izmot építeni.” „A menopauza után a hormonok miatt hiába edzel.” „Csontritkulással nem szabad súlyt emelni.” Ezek a mondatok nagyon gyakoriak, és sok nőt tartanak vissza éppen attól a mozgásformától, amire ebben az életszakaszban a legnagyobb szüksége lenne.
@@ -58,6 +58,15 @@ Ez **nem** azt jelenti, hogy csontritkulással bárki egyedül, otthon kezdjen e
 - **Kalcium és D-vitamin** a csontokhoz: erről érdemes az orvosoddal, dietetikussal egyeztetni.
 
 A nők és a súlyzós edzés kapcsolatáról további tévhiteket is cáfoltunk: [A nők a súlyzózástól túl izmosak lesznek?](/cikkek/nok-sulyzozas-tul-izmos/) és [Női vs. férfi edzés: tényleg ugyanolyan kell legyen?](/cikkek/noi-ferfi-edzes/)
+
+## Videók kipróbálásra
+
+Ha videóval edzenél, ezeket ajánlom:
+
+- **Michelle Briehler**: menopauza alatti és utáni edzések. [Keresés a YouTube-on](https://www.youtube.com/results?search_query=Michelle+Briehler+menopause+workout)
+- **Heather Robertson**: teljes testes edzések súlyzóval és anélkül, sok rövid, 20–30 perces videó. [Keresés a YouTube-on](https://www.youtube.com/results?search_query=Heather+Robertson+full+body+workout)
+
+> **Megjegyzés:** A videók nem a mi tartalmaink. Válassz a szintednek megfelelő változatot, és ha ízületi panaszod van, keress ugrásmentes („low impact”) edzést.
 
 ## Röviden
 
